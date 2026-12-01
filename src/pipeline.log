@@ -1,0 +1,543 @@
+Calibrating null model (alpha=0) on sbm_corporate.graphml for 104 steps...
+ eta  delta  final_active_edge_ratio  final_cross_silo_survival  delta_modularity_Q  delta_tacit_reach
+0.10  0.005                   1.0000                     1.0000             -0.1804             0.0125
+0.10  0.010                   0.9705                     0.9351             -0.1838             0.0125
+0.10  0.015                   0.9434                     0.8888             -0.1879             0.0125
+0.10  0.020                   0.9111                     0.8566             -0.1912             0.0125
+0.16  0.005                   1.0000                     1.0000             -0.1795             0.0125
+0.16  0.010                   0.9634                     0.9220             -0.1819             0.0125
+0.16  0.015                   0.9364                     0.8883             -0.1832             0.0125
+0.16  0.020                   0.9040                     0.8511             -0.1880             0.0125
+0.22  0.005                   1.0000                     1.0000             -0.1787             0.0125
+0.22  0.010                   0.9572                     0.9140             -0.1783             0.0125
+0.22  0.015                   0.9272                     0.8833             -0.1825             0.0125
+0.22  0.020                   0.8959                     0.8501             -0.1844             0.0125
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='quick' | graphs=['eu_core', 'sbm_corporate'] | conditions=5 | seeds=5 | total runs=50 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  4.2min
+[Parallel(n_jobs=4)]: Done  50 out of  50 | elapsed: 11.4min finished
+
+Finished 50 runs in 681.6s (13.63s/run).
+Saved summary    -> ../results/runs/quick/quick_summary.csv
+Saved timeseries -> ../results/runs/quick/quick_timeseries.csv
+
+        graph            condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+      eu_core a0.00_g0.70_standard                           0.683                      0.539               0.092                      0.958                0.884
+      eu_core a0.50_g0.70_referral                           0.725                      0.583               0.081                      0.978                0.886
+      eu_core a0.50_g0.70_standard                           0.728                      0.477               0.129                      0.974                0.859
+      eu_core a0.90_g0.70_referral                           0.755                      0.622               0.069                      0.973                0.889
+      eu_core a0.90_g0.70_standard                           0.751                      0.433               0.169                      0.936                0.845
+sbm_corporate a0.00_g0.70_standard                           0.846                      0.922              -0.185                      1.000                0.765
+sbm_corporate a0.50_g0.70_referral                           0.820                      0.951              -0.190                      1.000                0.759
+sbm_corporate a0.50_g0.70_standard                           0.811                      0.782              -0.134                      1.000                0.598
+sbm_corporate a0.90_g0.70_referral                           0.805                      0.976              -0.196                      1.000                0.767
+sbm_corporate a0.90_g0.70_standard                           0.786                      0.663              -0.076                      1.000                0.576
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='main' | graphs=['eu_core'] | conditions=37 | seeds=20 | total runs=740 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  2.9min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed: 15.8min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 37.1min
+[Parallel(n_jobs=4)]: Done 280 tasks      | elapsed: 68.6min
+[Parallel(n_jobs=4)]: Done 442 tasks      | elapsed: 109.7min
+[Parallel(n_jobs=4)]: Done 640 tasks      | elapsed: 161.8min
+[Parallel(n_jobs=4)]: Done 740 out of 740 | elapsed: 188.2min finished
+
+Finished 740 runs in 11291.8s (15.26s/run).
+Saved summary    -> ../results/runs/eu_core/main_summary.csv
+Saved timeseries -> ../results/runs/eu_core/main_timeseries.csv
+
+  graph         condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+eu_core a0.00_g0.60_p0.25                           0.686                      0.539               0.092                      0.956                0.886
+eu_core a0.25_g0.30_p0.10                           0.685                      0.525               0.099                      0.967                0.879
+eu_core a0.25_g0.30_p0.25                           0.686                      0.523               0.100                      0.935                0.879
+eu_core a0.25_g0.30_p0.40                           0.686                      0.523               0.100                      0.940                0.877
+eu_core a0.25_g0.60_p0.10                           0.698                      0.515               0.104                      0.950                0.874
+eu_core a0.25_g0.60_p0.25                           0.701                      0.514               0.105                      0.960                0.874
+eu_core a0.25_g0.60_p0.40                           0.697                      0.512               0.107                      0.943                0.871
+eu_core a0.25_g0.90_p0.10                           0.738                      0.503               0.109                      0.953                0.864
+eu_core a0.25_g0.90_p0.25                           0.740                      0.502               0.110                      0.922                0.860
+eu_core a0.25_g0.90_p0.40                           0.736                      0.500               0.112                      0.942                0.857
+eu_core a0.50_g0.30_p0.10                           0.680                      0.508               0.108                      0.942                0.877
+eu_core a0.50_g0.30_p0.25                           0.681                      0.508               0.109                      0.940                0.873
+eu_core a0.50_g0.30_p0.40                           0.680                      0.505               0.110                      0.962                0.870
+eu_core a0.50_g0.60_p0.10                           0.707                      0.489               0.120                      0.942                0.867
+eu_core a0.50_g0.60_p0.25                           0.708                      0.487               0.123                      0.940                0.864
+eu_core a0.50_g0.60_p0.40                           0.710                      0.485               0.125                      0.947                0.861
+eu_core a0.50_g0.90_p0.10                           0.789                      0.469               0.129                      0.920                0.848
+eu_core a0.50_g0.90_p0.25                           0.786                      0.463               0.135                      0.929                0.842
+eu_core a0.50_g0.90_p0.40                           0.790                      0.459               0.138                      0.932                0.834
+eu_core a0.75_g0.30_p0.10                           0.683                      0.493               0.118                      0.909                0.871
+eu_core a0.75_g0.30_p0.25                           0.678                      0.490               0.119                      0.941                0.871
+eu_core a0.75_g0.30_p0.40                           0.673                      0.489               0.120                      0.944                0.871
+eu_core a0.75_g0.60_p0.10                           0.718                      0.464               0.139                      0.951                0.860
+eu_core a0.75_g0.60_p0.25                           0.717                      0.460               0.144                      0.942                0.857
+eu_core a0.75_g0.60_p0.40                           0.714                      0.457               0.148                      0.948                0.855
+eu_core a0.75_g0.90_p0.10                           0.835                      0.432               0.160                      0.945                0.839
+eu_core a0.75_g0.90_p0.25                           0.837                      0.425               0.170                      0.916                0.830
+eu_core a0.75_g0.90_p0.40                           0.836                      0.420               0.177                      0.929                0.824
+eu_core a1.00_g0.30_p0.10                           0.675                      0.478               0.128                      0.904                0.867
+eu_core a1.00_g0.30_p0.25                           0.672                      0.473               0.131                      0.944                0.865
+eu_core a1.00_g0.30_p0.40                           0.670                      0.471               0.132                      0.955                0.864
+eu_core a1.00_g0.60_p0.10                           0.730                      0.439               0.161                      0.930                0.855
+eu_core a1.00_g0.60_p0.25                           0.729                      0.434               0.169                      0.930                0.850
+eu_core a1.00_g0.60_p0.40                           0.724                      0.428               0.177                      0.925                0.850
+eu_core a1.00_g0.90_p0.10                           0.887                      0.397               0.202                      0.900                0.836
+eu_core a1.00_g0.90_p0.25                           0.883                      0.387               0.220                      0.897                0.830
+eu_core a1.00_g0.90_p0.40                           0.887                      0.379               0.237                      0.889                0.820
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='interventions' | graphs=['eu_core'] | conditions=13 | seeds=20 | total runs=260 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  2.8min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed: 16.2min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 39.7min
+[Parallel(n_jobs=4)]: Done 260 out of 260 | elapsed: 69.0min finished
+
+Finished 260 runs in 4142.2s (15.93s/run).
+Saved summary    -> ../results/runs/eu_core/interventions_summary.csv
+Saved timeseries -> ../results/runs/eu_core/interventions_timeseries.csv
+
+  graph      condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+eu_core a0.00_standard                           0.686                      0.539               0.092                      0.956                0.886
+eu_core a0.25_referral                           0.719                      0.565               0.083                      0.956                0.887
+eu_core a0.25_standard                           0.724                      0.506               0.109                      0.937                0.866
+eu_core   a0.25_verify                           0.720                      0.567               0.082                      0.931                0.886
+eu_core a0.50_referral                           0.752                      0.589               0.075                      0.954                0.887
+eu_core a0.50_standard                           0.754                      0.473               0.131                      0.953                0.856
+eu_core   a0.50_verify                           0.748                      0.595               0.071                      0.957                0.888
+eu_core a0.75_referral                           0.783                      0.614               0.065                      0.965                0.887
+eu_core a0.75_standard                           0.786                      0.438               0.160                      0.938                0.844
+eu_core   a0.75_verify                           0.787                      0.624               0.058                      0.964                0.888
+eu_core a1.00_referral                           0.816                      0.637               0.053                      0.953                0.884
+eu_core a1.00_standard                           0.817                      0.405               0.199                      0.904                0.839
+eu_core   a1.00_verify                           0.816                      0.651               0.045                      0.942                0.887
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='main' | graphs=['sbm_siloed'] | conditions=37 | seeds=20 | total runs=740 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  1.3min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed:  7.4min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 17.7min
+[Parallel(n_jobs=4)]: Done 280 tasks      | elapsed: 32.5min
+[Parallel(n_jobs=4)]: Done 442 tasks      | elapsed: 52.7min
+[Parallel(n_jobs=4)]: Done 640 tasks      | elapsed: 78.3min
+[Parallel(n_jobs=4)]: Done 740 out of 740 | elapsed: 91.3min finished
+
+Finished 740 runs in 5479.5s (7.40s/run).
+Saved summary    -> ../results/runs/sbm_siloed/main_summary.csv
+Saved timeseries -> ../results/runs/sbm_siloed/main_timeseries.csv
+
+     graph         condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+sbm_siloed a0.00_g0.60_p0.25                           0.832                      0.983              -0.138                        1.0                0.807
+sbm_siloed a0.25_g0.30_p0.10                           0.816                      0.977              -0.135                        1.0                0.802
+sbm_siloed a0.25_g0.30_p0.25                           0.823                      0.977              -0.135                        1.0                0.799
+sbm_siloed a0.25_g0.30_p0.40                           0.821                      0.973              -0.134                        1.0                0.796
+sbm_siloed a0.25_g0.60_p0.10                           0.818                      0.948              -0.128                        1.0                0.771
+sbm_siloed a0.25_g0.60_p0.25                           0.821                      0.941              -0.125                        1.0                0.764
+sbm_siloed a0.25_g0.60_p0.40                           0.813                      0.939              -0.124                        1.0                0.759
+sbm_siloed a0.25_g0.90_p0.10                           0.846                      0.892              -0.120                        1.0                0.707
+sbm_siloed a0.25_g0.90_p0.25                           0.845                      0.878              -0.117                        1.0                0.688
+sbm_siloed a0.25_g0.90_p0.40                           0.845                      0.866              -0.115                        1.0                0.670
+sbm_siloed a0.50_g0.30_p0.10                           0.800                      0.971              -0.132                        1.0                0.797
+sbm_siloed a0.50_g0.30_p0.25                           0.803                      0.969              -0.131                        1.0                0.791
+sbm_siloed a0.50_g0.30_p0.40                           0.797                      0.965              -0.130                        1.0                0.789
+sbm_siloed a0.50_g0.60_p0.10                           0.798                      0.912              -0.117                        1.0                0.749
+sbm_siloed a0.50_g0.60_p0.25                           0.797                      0.901              -0.112                        1.0                0.732
+sbm_siloed a0.50_g0.60_p0.40                           0.790                      0.889              -0.108                        1.0                0.719
+sbm_siloed a0.50_g0.90_p0.10                           0.857                      0.804              -0.099                        1.0                0.638
+sbm_siloed a0.50_g0.90_p0.25                           0.863                      0.772              -0.090                        1.0                0.616
+sbm_siloed a0.50_g0.90_p0.40                           0.860                      0.740              -0.084                        1.0                0.571
+sbm_siloed a0.75_g0.30_p0.10                           0.780                      0.962              -0.129                        1.0                0.791
+sbm_siloed a0.75_g0.30_p0.25                           0.780                      0.959              -0.127                        1.0                0.790
+sbm_siloed a0.75_g0.30_p0.40                           0.781                      0.953              -0.125                        1.0                0.779
+sbm_siloed a0.75_g0.60_p0.10                           0.782                      0.878              -0.105                        1.0                0.729
+sbm_siloed a0.75_g0.60_p0.25                           0.785                      0.860              -0.097                        1.0                0.716
+sbm_siloed a0.75_g0.60_p0.40                           0.787                      0.841              -0.089                        1.0                0.698
+sbm_siloed a0.75_g0.90_p0.10                           0.876                      0.719              -0.072                        1.0                0.616
+sbm_siloed a0.75_g0.90_p0.25                           0.876                      0.668              -0.057                        1.0                0.573
+sbm_siloed a0.75_g0.90_p0.40                           0.871                      0.623              -0.045                        1.0                0.542
+sbm_siloed a1.00_g0.30_p0.10                           0.764                      0.955              -0.125                        1.0                0.783
+sbm_siloed a1.00_g0.30_p0.25                           0.761                      0.953              -0.123                        1.0                0.782
+sbm_siloed a1.00_g0.30_p0.40                           0.769                      0.948              -0.121                        1.0                0.777
+sbm_siloed a1.00_g0.60_p0.10                           0.774                      0.846              -0.091                        1.0                0.728
+sbm_siloed a1.00_g0.60_p0.25                           0.769                      0.811              -0.079                        1.0                0.702
+sbm_siloed a1.00_g0.60_p0.40                           0.772                      0.793              -0.069                        1.0                0.689
+sbm_siloed a1.00_g0.90_p0.10                           0.883                      0.631              -0.040                        1.0                0.622
+sbm_siloed a1.00_g0.90_p0.25                           0.887                      0.560              -0.013                        1.0                0.582
+sbm_siloed a1.00_g0.90_p0.40                           0.886                      0.501               0.007                        1.0                0.552
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='interventions' | graphs=['sbm_siloed'] | conditions=13 | seeds=20 | total runs=260 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  1.3min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed:  7.5min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 18.6min
+[Parallel(n_jobs=4)]: Done 260 out of 260 | elapsed: 32.8min finished
+
+Finished 260 runs in 1970.5s (7.58s/run).
+Saved summary    -> ../results/runs/sbm_siloed/interventions_summary.csv
+Saved timeseries -> ../results/runs/sbm_siloed/interventions_timeseries.csv
+
+     graph      condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+sbm_siloed a0.00_standard                           0.832                      0.983              -0.138                        1.0                0.807
+sbm_siloed a0.25_referral                           0.827                      0.988              -0.143                        1.0                0.799
+sbm_siloed a0.25_standard                           0.830                      0.903              -0.119                        1.0                0.721
+sbm_siloed   a0.25_verify                           0.834                      0.988              -0.144                        1.0                0.800
+sbm_siloed a0.50_referral                           0.830                      0.992              -0.149                        1.0                0.801
+sbm_siloed a0.50_standard                           0.827                      0.826              -0.098                        1.0                0.665
+sbm_siloed   a0.50_verify                           0.833                      0.991              -0.151                        1.0                0.800
+sbm_siloed a0.75_referral                           0.829                      0.995              -0.156                        1.0                0.798
+sbm_siloed a0.75_standard                           0.829                      0.746              -0.071                        1.0                0.634
+sbm_siloed   a0.75_verify                           0.837                      0.996              -0.158                        1.0                0.799
+sbm_siloed a1.00_referral                           0.829                      0.999              -0.164                        1.0                0.806
+sbm_siloed a1.00_standard                           0.825                      0.665              -0.039                        1.0                0.635
+sbm_siloed   a1.00_verify                           0.829                      0.999              -0.167                        1.0                0.808
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='main' | graphs=['sbm_corporate'] | conditions=37 | seeds=20 | total runs=740 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  1.3min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed:  7.5min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 17.9min
+[Parallel(n_jobs=4)]: Done 280 tasks      | elapsed: 32.9min
+[Parallel(n_jobs=4)]: Done 442 tasks      | elapsed: 53.1min
+[Parallel(n_jobs=4)]: Done 640 tasks      | elapsed: 78.8min
+[Parallel(n_jobs=4)]: Done 740 out of 740 | elapsed: 92.3min finished
+
+Finished 740 runs in 5535.2s (7.48s/run).
+Saved summary    -> ../results/runs/sbm_corporate/main_summary.csv
+Saved timeseries -> ../results/runs/sbm_corporate/main_timeseries.csv
+
+        graph         condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+sbm_corporate a0.00_g0.60_p0.25                           0.847                      0.918              -0.185                        1.0                0.765
+sbm_corporate a0.25_g0.30_p0.10                           0.825                      0.901              -0.177                        1.0                0.742
+sbm_corporate a0.25_g0.30_p0.25                           0.829                      0.903              -0.176                        1.0                0.739
+sbm_corporate a0.25_g0.30_p0.40                           0.827                      0.901              -0.174                        1.0                0.740
+sbm_corporate a0.25_g0.60_p0.10                           0.823                      0.870              -0.167                        1.0                0.698
+sbm_corporate a0.25_g0.60_p0.25                           0.823                      0.866              -0.165                        1.0                0.686
+sbm_corporate a0.25_g0.60_p0.40                           0.823                      0.861              -0.163                        1.0                0.669
+sbm_corporate a0.25_g0.90_p0.10                           0.854                      0.822              -0.159                        1.0                0.620
+sbm_corporate a0.25_g0.90_p0.25                           0.860                      0.808              -0.156                        1.0                0.602
+sbm_corporate a0.25_g0.90_p0.40                           0.856                      0.797              -0.153                        1.0                0.569
+sbm_corporate a0.50_g0.30_p0.10                           0.813                      0.886              -0.169                        1.0                0.730
+sbm_corporate a0.50_g0.30_p0.25                           0.804                      0.886              -0.168                        1.0                0.727
+sbm_corporate a0.50_g0.30_p0.40                           0.808                      0.881              -0.165                        1.0                0.715
+sbm_corporate a0.50_g0.60_p0.10                           0.805                      0.822              -0.147                        1.0                0.643
+sbm_corporate a0.50_g0.60_p0.25                           0.805                      0.813              -0.143                        1.0                0.637
+sbm_corporate a0.50_g0.60_p0.40                           0.805                      0.803              -0.138                        1.0                0.626
+sbm_corporate a0.50_g0.90_p0.10                           0.866                      0.724              -0.127                        1.0                0.538
+sbm_corporate a0.50_g0.90_p0.25                           0.866                      0.695              -0.118                        1.0                0.494
+sbm_corporate a0.50_g0.90_p0.40                           0.864                      0.672              -0.111                        1.0                0.480
+sbm_corporate a0.75_g0.30_p0.10                           0.794                      0.874              -0.160                        1.0                0.722
+sbm_corporate a0.75_g0.30_p0.25                           0.792                      0.872              -0.158                        1.0                0.715
+sbm_corporate a0.75_g0.30_p0.40                           0.784                      0.863              -0.154                        1.0                0.699
+sbm_corporate a0.75_g0.60_p0.10                           0.781                      0.775              -0.125                        1.0                0.640
+sbm_corporate a0.75_g0.60_p0.25                           0.791                      0.757              -0.117                        1.0                0.618
+sbm_corporate a0.75_g0.60_p0.40                           0.779                      0.747              -0.108                        1.0                0.602
+sbm_corporate a0.75_g0.90_p0.10                           0.871                      0.623              -0.084                        1.0                0.499
+sbm_corporate a0.75_g0.90_p0.25                           0.875                      0.580              -0.068                        1.0                0.470
+sbm_corporate a0.75_g0.90_p0.40                           0.877                      0.547              -0.054                        1.0                0.451
+sbm_corporate a1.00_g0.30_p0.10                           0.771                      0.857              -0.151                        1.0                0.717
+sbm_corporate a1.00_g0.30_p0.25                           0.771                      0.852              -0.147                        1.0                0.710
+sbm_corporate a1.00_g0.30_p0.40                           0.769                      0.848              -0.143                        1.0                0.707
+sbm_corporate a1.00_g0.60_p0.10                           0.767                      0.728              -0.099                        1.0                0.640
+sbm_corporate a1.00_g0.60_p0.25                           0.770                      0.706              -0.086                        1.0                0.624
+sbm_corporate a1.00_g0.60_p0.40                           0.772                      0.686              -0.072                        1.0                0.607
+sbm_corporate a1.00_g0.90_p0.10                           0.881                      0.529              -0.028                        1.0                0.520
+sbm_corporate a1.00_g0.90_p0.25                           0.885                      0.474               0.004                        1.0                0.517
+sbm_corporate a1.00_g0.90_p0.40                           0.886                      0.425               0.030                        1.0                0.461
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='interventions' | graphs=['sbm_corporate'] | conditions=13 | seeds=20 | total runs=260 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  1.7min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed:  9.6min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 21.0min
+[Parallel(n_jobs=4)]: Done 260 out of 260 | elapsed: 35.4min finished
+
+Finished 260 runs in 2125.3s (8.17s/run).
+Saved summary    -> ../results/runs/sbm_corporate/interventions_summary.csv
+Saved timeseries -> ../results/runs/sbm_corporate/interventions_timeseries.csv
+
+        graph      condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+sbm_corporate a0.00_standard                           0.847                      0.918              -0.185                        1.0                0.765
+sbm_corporate a0.25_referral                           0.838                      0.939              -0.190                        1.0                0.756
+sbm_corporate a0.25_standard                           0.834                      0.832              -0.159                        1.0                0.632
+sbm_corporate   a0.25_verify                           0.844                      0.936              -0.190                        1.0                0.762
+sbm_corporate a0.50_referral                           0.837                      0.953              -0.194                        1.0                0.758
+sbm_corporate a0.50_standard                           0.842                      0.739              -0.125                        1.0                0.547
+sbm_corporate   a0.50_verify                           0.834                      0.955              -0.198                        1.0                0.757
+sbm_corporate a0.75_referral                           0.832                      0.969              -0.201                        1.0                0.764
+sbm_corporate a0.75_standard                           0.834                      0.650              -0.083                        1.0                0.523
+sbm_corporate   a0.75_verify                           0.835                      0.972              -0.206                        1.0                0.767
+sbm_corporate a1.00_referral                           0.829                      0.986              -0.207                        1.0                0.773
+sbm_corporate a1.00_standard                           0.825                      0.563              -0.031                        1.0                0.550
+sbm_corporate   a1.00_verify                           0.829                      0.989              -0.214                        1.0                0.777
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='main' | graphs=['sbm_flat'] | conditions=37 | seeds=20 | total runs=740 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  1.5min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed:  8.6min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 20.8min
+[Parallel(n_jobs=4)]: Done 280 tasks      | elapsed: 38.4min
+[Parallel(n_jobs=4)]: Done 442 tasks      | elapsed: 61.6min
+[Parallel(n_jobs=4)]: Done 640 tasks      | elapsed: 93.3min
+[Parallel(n_jobs=4)]: Done 740 out of 740 | elapsed: 108.5min finished
+
+Finished 740 runs in 6510.3s (8.80s/run).
+Saved summary    -> ../results/runs/sbm_flat/main_summary.csv
+Saved timeseries -> ../results/runs/sbm_flat/main_timeseries.csv
+
+   graph         condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+sbm_flat a0.00_g0.60_p0.25                           0.865                      0.771              -0.060                        1.0                0.686
+sbm_flat a0.25_g0.30_p0.10                           0.840                      0.753              -0.046                        1.0                0.657
+sbm_flat a0.25_g0.30_p0.25                           0.840                      0.750              -0.044                        1.0                0.642
+sbm_flat a0.25_g0.30_p0.40                           0.841                      0.749              -0.043                        1.0                0.646
+sbm_flat a0.25_g0.60_p0.10                           0.841                      0.725              -0.036                        1.0                0.595
+sbm_flat a0.25_g0.60_p0.25                           0.840                      0.719              -0.033                        1.0                0.584
+sbm_flat a0.25_g0.60_p0.40                           0.843                      0.717              -0.032                        1.0                0.566
+sbm_flat a0.25_g0.90_p0.10                           0.869                      0.689              -0.030                        1.0                0.531
+sbm_flat a0.25_g0.90_p0.25                           0.872                      0.684              -0.028                        1.0                0.504
+sbm_flat a0.25_g0.90_p0.40                           0.873                      0.678              -0.027                        1.0                0.498
+sbm_flat a0.50_g0.30_p0.10                           0.823                      0.736              -0.030                        1.0                0.636
+sbm_flat a0.50_g0.30_p0.25                           0.820                      0.733              -0.027                        1.0                0.623
+sbm_flat a0.50_g0.30_p0.40                           0.816                      0.728              -0.024                        1.0                0.617
+sbm_flat a0.50_g0.60_p0.10                           0.816                      0.677              -0.006                        1.0                0.547
+sbm_flat a0.50_g0.60_p0.25                           0.818                      0.671              -0.003                        1.0                0.528
+sbm_flat a0.50_g0.60_p0.40                           0.815                      0.663               0.001                        1.0                0.525
+sbm_flat a0.50_g0.90_p0.10                           0.875                      0.611               0.008                        1.0                0.444
+sbm_flat a0.50_g0.90_p0.25                           0.883                      0.597               0.014                        1.0                0.432
+sbm_flat a0.50_g0.90_p0.40                           0.879                      0.583               0.018                        1.0                0.414
+sbm_flat a0.75_g0.30_p0.10                           0.801                      0.718              -0.013                        1.0                0.634
+sbm_flat a0.75_g0.30_p0.25                           0.807                      0.712              -0.008                        1.0                0.625
+sbm_flat a0.75_g0.30_p0.40                           0.798                      0.709              -0.004                        1.0                0.611
+sbm_flat a0.75_g0.60_p0.10                           0.800                      0.629               0.027                        1.0                0.555
+sbm_flat a0.75_g0.60_p0.25                           0.801                      0.620               0.034                        1.0                0.537
+sbm_flat a0.75_g0.60_p0.40                           0.797                      0.611               0.041                        1.0                0.528
+sbm_flat a0.75_g0.90_p0.10                           0.882                      0.531               0.060                        1.0                0.464
+sbm_flat a0.75_g0.90_p0.25                           0.880                      0.511               0.071                        1.0                0.461
+sbm_flat a0.75_g0.90_p0.40                           0.886                      0.495               0.080                        1.0                0.457
+sbm_flat a1.00_g0.30_p0.10                           0.778                      0.701               0.006                        1.0                0.648
+sbm_flat a1.00_g0.30_p0.25                           0.777                      0.691               0.013                        1.0                0.638
+sbm_flat a1.00_g0.30_p0.40                           0.776                      0.682               0.020                        1.0                0.634
+sbm_flat a1.00_g0.60_p0.10                           0.768                      0.586               0.067                        1.0                0.600
+sbm_flat a1.00_g0.60_p0.25                           0.769                      0.569               0.081                        1.0                0.597
+sbm_flat a1.00_g0.60_p0.40                           0.772                      0.556               0.091                        1.0                0.583
+sbm_flat a1.00_g0.90_p0.10                           0.886                      0.448               0.135                        1.0                0.571
+sbm_flat a1.00_g0.90_p0.25                           0.891                      0.423               0.159                        1.0                0.561
+sbm_flat a1.00_g0.90_p0.40                           0.893                      0.402               0.178                        1.0                0.564
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='interventions' | graphs=['sbm_flat'] | conditions=13 | seeds=20 | total runs=260 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  1.5min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed:  8.8min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 22.6min
+[Parallel(n_jobs=4)]: Done 260 out of 260 | elapsed: 38.6min finished
+
+Finished 260 runs in 2316.6s (8.91s/run).
+Saved summary    -> ../results/runs/sbm_flat/interventions_summary.csv
+Saved timeseries -> ../results/runs/sbm_flat/interventions_timeseries.csv
+
+   graph      condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+sbm_flat a0.00_standard                           0.865                      0.771              -0.060                        1.0                0.686
+sbm_flat a0.25_referral                           0.860                      0.801              -0.060                        1.0                0.688
+sbm_flat a0.25_standard                           0.856                      0.697              -0.029                        1.0                0.539
+sbm_flat   a0.25_verify                           0.854                      0.803              -0.062                        1.0                0.695
+sbm_flat a0.50_referral                           0.852                      0.830              -0.061                        1.0                0.690
+sbm_flat a0.50_standard                           0.849                      0.623               0.009                        1.0                0.462
+sbm_flat   a0.50_verify                           0.848                      0.835              -0.065                        1.0                0.705
+sbm_flat a0.75_referral                           0.844                      0.858              -0.062                        1.0                0.693
+sbm_flat a0.75_standard                           0.838                      0.549               0.060                        1.0                0.480
+sbm_flat   a0.75_verify                           0.844                      0.869              -0.069                        1.0                0.711
+sbm_flat a1.00_referral                           0.837                      0.888              -0.062                        1.0                0.699
+sbm_flat a1.00_standard                           0.831                      0.476               0.129                        1.0                0.566
+sbm_flat   a1.00_verify                           0.834                      0.902              -0.073                        1.0                0.706
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='main' | graphs=['enron_core'] | conditions=37 | seeds=20 | total runs=740 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  9.4min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed: 49.1min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 121.9min
+[Parallel(n_jobs=4)]: Done 280 tasks      | elapsed: 209.6min
+[Parallel(n_jobs=4)]: Done 442 tasks      | elapsed: 304.2min
+[Parallel(n_jobs=4)]: Done 640 tasks      | elapsed: 423.0min
+[Parallel(n_jobs=4)]: Done 740 out of 740 | elapsed: 491.3min finished
+
+Finished 740 runs in 29479.7s (39.84s/run).
+Saved summary    -> ../results/runs/enron_core/main_summary.csv
+Saved timeseries -> ../results/runs/enron_core/main_timeseries.csv
+
+     graph         condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+enron_core a0.00_g0.60_p0.25                           0.863                      0.520              -0.091                        1.0                0.910
+enron_core a0.25_g0.30_p0.10                           0.845                      0.519              -0.089                        1.0                0.907
+enron_core a0.25_g0.30_p0.25                           0.848                      0.518              -0.089                        1.0                0.906
+enron_core a0.25_g0.30_p0.40                           0.840                      0.516              -0.088                        1.0                0.904
+enron_core a0.25_g0.60_p0.10                           0.837                      0.507              -0.085                        1.0                0.897
+enron_core a0.25_g0.60_p0.25                           0.839                      0.504              -0.085                        1.0                0.894
+enron_core a0.25_g0.60_p0.40                           0.837                      0.503              -0.084                        1.0                0.888
+enron_core a0.25_g0.90_p0.10                           0.873                      0.486              -0.082                        1.0                0.866
+enron_core a0.25_g0.90_p0.25                           0.871                      0.483              -0.081                        1.0                0.861
+enron_core a0.25_g0.90_p0.40                           0.873                      0.480              -0.081                        1.0                0.855
+enron_core a0.50_g0.30_p0.10                           0.821                      0.520              -0.086                        1.0                0.904
+enron_core a0.50_g0.30_p0.25                           0.821                      0.517              -0.086                        1.0                0.902
+enron_core a0.50_g0.30_p0.40                           0.823                      0.514              -0.085                        1.0                0.900
+enron_core a0.50_g0.60_p0.10                           0.812                      0.494              -0.079                        1.0                0.889
+enron_core a0.50_g0.60_p0.25                           0.811                      0.489              -0.077                        1.0                0.882
+enron_core a0.50_g0.60_p0.40                           0.814                      0.485              -0.076                        1.0                0.875
+enron_core a0.50_g0.90_p0.10                           0.876                      0.454              -0.070                        1.0                0.843
+enron_core a0.50_g0.90_p0.25                           0.876                      0.446              -0.067                        1.0                0.831
+enron_core a0.50_g0.90_p0.40                           0.876                      0.438              -0.064                        1.0                0.820
+enron_core a0.75_g0.30_p0.10                           0.803                      0.521              -0.083                        1.0                0.901
+enron_core a0.75_g0.30_p0.25                           0.800                      0.514              -0.082                        1.0                0.901
+enron_core a0.75_g0.30_p0.40                           0.797                      0.511              -0.082                        1.0                0.897
+enron_core a0.75_g0.60_p0.10                           0.788                      0.481              -0.070                        1.0                0.887
+enron_core a0.75_g0.60_p0.25                           0.788                      0.474              -0.067                        1.0                0.880
+enron_core a0.75_g0.60_p0.40                           0.789                      0.468              -0.064                        1.0                0.877
+enron_core a0.75_g0.90_p0.10                           0.884                      0.420              -0.052                        1.0                0.844
+enron_core a0.75_g0.90_p0.25                           0.887                      0.409              -0.046                        1.0                0.830
+enron_core a0.75_g0.90_p0.40                           0.887                      0.398              -0.041                        1.0                0.818
+enron_core a1.00_g0.30_p0.10                           0.782                      0.521              -0.080                        1.0                0.899
+enron_core a1.00_g0.30_p0.25                           0.778                      0.514              -0.079                        1.0                0.897
+enron_core a1.00_g0.30_p0.40                           0.774                      0.507              -0.078                        1.0                0.894
+enron_core a1.00_g0.60_p0.10                           0.764                      0.469              -0.061                        1.0                0.888
+enron_core a1.00_g0.60_p0.25                           0.762                      0.459              -0.056                        1.0                0.885
+enron_core a1.00_g0.60_p0.40                           0.757                      0.449              -0.051                        1.0                0.882
+enron_core a1.00_g0.90_p0.10                           0.893                      0.388              -0.026                        1.0                0.865
+enron_core a1.00_g0.90_p0.25                           0.891                      0.372              -0.012                        1.0                0.855
+enron_core a1.00_g0.90_p0.40                           0.894                      0.358              -0.001                        1.0                0.851
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='interventions' | graphs=['enron_core'] | conditions=13 | seeds=20 | total runs=260 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  9.1min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed: 48.8min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 115.4min
+[Parallel(n_jobs=4)]: Done 260 out of 260 | elapsed: 196.5min finished
+
+Finished 260 runs in 11790.1s (45.35s/run).
+Saved summary    -> ../results/runs/enron_core/interventions_summary.csv
+Saved timeseries -> ../results/runs/enron_core/interventions_timeseries.csv
+
+     graph      condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+enron_core a0.00_standard                           0.863                      0.520              -0.091                        1.0                0.910
+enron_core a0.25_referral                           0.854                      0.538              -0.101                        1.0                0.910
+enron_core a0.25_standard                           0.853                      0.492              -0.082                        1.0                0.875
+enron_core   a0.25_verify                           0.858                      0.541              -0.102                        1.0                0.909
+enron_core a0.50_referral                           0.844                      0.555              -0.113                        1.0                0.910
+enron_core a0.50_standard                           0.846                      0.463              -0.070                        1.0                0.855
+enron_core   a0.50_verify                           0.845                      0.561              -0.116                        1.0                0.911
+enron_core a0.75_referral                           0.839                      0.574              -0.128                        1.0                0.913
+enron_core a0.75_standard                           0.834                      0.434              -0.054                        1.0                0.854
+enron_core   a0.75_verify                           0.837                      0.581              -0.133                        1.0                0.912
+enron_core a1.00_referral                           0.829                      0.591              -0.146                        1.0                0.909
+enron_core a1.00_standard                           0.827                      0.406              -0.031                        1.0                0.869
+enron_core   a1.00_verify                           0.826                      0.602              -0.152                        1.0                0.910
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='robustness' | graphs=['eu_core'] | conditions=27 | seeds=20 | total runs=540 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  2.5min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed: 16.1min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 33.7min
+[Parallel(n_jobs=4)]: Done 280 tasks      | elapsed: 60.6min
+[Parallel(n_jobs=4)]: Done 442 tasks      | elapsed: 94.6min
+[Parallel(n_jobs=4)]: Done 540 out of 540 | elapsed: 115.1min finished
+
+Finished 540 runs in 6904.7s (12.79s/run).
+Saved summary    -> ../results/runs/eu_core/robustness_summary.csv
+Saved timeseries -> ../results/runs/eu_core/robustness_timeseries.csv
+
+  graph                    condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+eu_core adopt_connectors_first_a0.25                           0.678                      0.462               0.128                      0.925                0.808
+eu_core adopt_connectors_first_a0.50                           0.688                      0.432               0.154                      0.962                0.788
+eu_core adopt_connectors_first_a0.75                           0.696                      0.421               0.184                      0.913                0.839
+eu_core  adopt_periphery_first_a0.25                           0.754                      0.539               0.089                      0.970                0.886
+eu_core  adopt_periphery_first_a0.50                           0.762                      0.527               0.105                      0.933                0.902
+eu_core  adopt_periphery_first_a0.75                           0.777                      0.497               0.128                      0.954                0.895
+eu_core           adopt_random_a0.25                           0.704                      0.509               0.108                      0.964                0.868
+eu_core           adopt_random_a0.50                           0.729                      0.479               0.128                      0.949                0.859
+eu_core           adopt_random_a0.75                           0.743                      0.451               0.152                      0.915                0.851
+eu_core      decay_exponential_a0.00                           0.686                      0.539               0.092                      0.956                0.886
+eu_core      decay_exponential_a0.50                           0.730                      0.480               0.127                      0.944                0.860
+eu_core      decay_exponential_a0.90                           0.755                      0.433               0.170                      0.924                0.846
+eu_core           decay_linear_a0.00                           0.687                      0.148               0.143                      0.936                0.826
+eu_core           decay_linear_a0.50                           0.722                      0.106               0.207                      0.938                0.757
+eu_core           decay_linear_a0.90                           0.754                      0.073               0.288                      0.863                0.717
+eu_core              qexp_0.50_a0.00                           0.689                      0.539               0.091                      0.975                0.883
+eu_core              qexp_0.50_a0.75                           0.742                      0.449               0.144                      0.919                0.852
+eu_core              qexp_0.70_a0.00                           0.685                      0.541               0.091                      0.957                0.885
+eu_core              qexp_0.70_a0.75                           0.742                      0.450               0.153                      0.910                0.852
+eu_core              qexp_0.85_a0.00                           0.689                      0.540               0.091                      0.975                0.885
+eu_core              qexp_0.85_a0.75                           0.740                      0.452               0.159                      0.913                0.850
+eu_core            rewire_0.00_a0.00                           0.688                      0.540               0.092                      0.963                0.883
+eu_core            rewire_0.00_a0.75                           0.740                      0.451               0.152                      0.927                0.850
+eu_core            rewire_0.02_a0.00                           0.689                      0.602               0.074                      0.962                0.907
+eu_core            rewire_0.02_a0.75                           0.742                      0.513               0.120                      0.956                0.887
+eu_core            rewire_0.05_a0.00                           0.689                      0.697               0.053                      0.961                0.926
+eu_core            rewire_0.05_a0.75                           0.744                      0.608               0.084                      0.942                0.913
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='robustness' | graphs=['sbm_corporate'] | conditions=27 | seeds=20 | total runs=540 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  1.1min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed:  6.6min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 15.1min
+[Parallel(n_jobs=4)]: Done 280 tasks      | elapsed: 28.1min
+[Parallel(n_jobs=4)]: Done 442 tasks      | elapsed: 44.2min
+[Parallel(n_jobs=4)]: Done 540 out of 540 | elapsed: 54.0min finished
+
+Finished 540 runs in 3239.2s (6.00s/run).
+Saved summary    -> ../results/runs/sbm_corporate/robustness_summary.csv
+Saved timeseries -> ../results/runs/sbm_corporate/robustness_timeseries.csv
+
+        graph                    condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+sbm_corporate adopt_connectors_first_a0.25                           0.830                      0.820              -0.153                        1.0                0.382
+sbm_corporate adopt_connectors_first_a0.50                           0.813                      0.739              -0.122                        1.0                0.227
+sbm_corporate adopt_connectors_first_a0.75                           0.800                      0.679              -0.088                        1.0                0.322
+sbm_corporate  adopt_periphery_first_a0.25                           0.825                      0.880              -0.170                        1.0                0.807
+sbm_corporate  adopt_periphery_first_a0.50                           0.815                      0.818              -0.146                        1.0                0.855
+sbm_corporate  adopt_periphery_first_a0.75                           0.804                      0.740              -0.111                        1.0                0.794
+sbm_corporate           adopt_random_a0.25                           0.827                      0.848              -0.161                        1.0                0.660
+sbm_corporate           adopt_random_a0.50                           0.819                      0.780              -0.133                        1.0                0.590
+sbm_corporate           adopt_random_a0.75                           0.799                      0.710              -0.102                        1.0                0.570
+sbm_corporate      decay_exponential_a0.00                           0.847                      0.918              -0.185                        1.0                0.765
+sbm_corporate      decay_exponential_a0.50                           0.817                      0.780              -0.134                        1.0                0.595
+sbm_corporate      decay_exponential_a0.90                           0.792                      0.667              -0.077                        1.0                0.577
+sbm_corporate           decay_linear_a0.00                           0.836                      0.564              -0.147                        1.0                0.603
+sbm_corporate           decay_linear_a0.50                           0.819                      0.317              -0.055                        1.0                0.341
+sbm_corporate           decay_linear_a0.90                           0.802                      0.123               0.056                        1.0                0.265
+sbm_corporate              qexp_0.50_a0.00                           0.841                      0.919              -0.185                        1.0                0.766
+sbm_corporate              qexp_0.50_a0.75                           0.800                      0.706              -0.114                        1.0                0.579
+sbm_corporate              qexp_0.70_a0.00                           0.843                      0.920              -0.185                        1.0                0.766
+sbm_corporate              qexp_0.70_a0.75                           0.804                      0.711              -0.101                        1.0                0.568
+sbm_corporate              qexp_0.85_a0.00                           0.839                      0.918              -0.185                        1.0                0.765
+sbm_corporate              qexp_0.85_a0.75                           0.803                      0.714              -0.092                        1.0                0.574
+sbm_corporate            rewire_0.00_a0.00                           0.843                      0.919              -0.185                        1.0                0.766
+sbm_corporate            rewire_0.00_a0.75                           0.806                      0.709              -0.101                        1.0                0.578
+sbm_corporate            rewire_0.02_a0.00                           0.842                      1.000              -0.190                        1.0                0.800
+sbm_corporate            rewire_0.02_a0.75                           0.800                      0.954              -0.135                        1.0                0.721
+sbm_corporate            rewire_0.05_a0.00                           0.848                      1.000              -0.190                        1.0                0.801
+sbm_corporate            rewire_0.05_a0.75                           0.804                      1.000              -0.140                        1.0                0.733
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+Launching preset='robustness' | graphs=['enron_core'] | conditions=27 | seeds=20 | total runs=540 | workers=4
+[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  6.9min
+[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed: 38.7min
+[Parallel(n_jobs=4)]: Done 154 tasks      | elapsed: 84.3min
+[Parallel(n_jobs=4)]: Done 280 tasks      | elapsed: 161.6min
+[Parallel(n_jobs=4)]: Done 442 tasks      | elapsed: 260.4min
+[Parallel(n_jobs=4)]: Done 540 out of 540 | elapsed: 319.4min finished
+
+Finished 540 runs in 19163.1s (35.49s/run).
+Saved summary    -> ../results/runs/enron_core/robustness_summary.csv
+Saved timeseries -> ../results/runs/enron_core/robustness_timeseries.csv
+
+     graph                    condition  final_explicit_resolution_rate  final_cross_silo_survival  delta_modularity_Q  final_tacit_cascade_reach  connector_rank_corr
+enron_core adopt_connectors_first_a0.25                           0.843                      0.476              -0.080                        1.0                0.799
+enron_core adopt_connectors_first_a0.50                           0.822                      0.454              -0.065                        1.0                0.732
+enron_core adopt_connectors_first_a0.75                           0.804                      0.441              -0.051                        1.0                0.780
+enron_core  adopt_periphery_first_a0.25                           0.847                      0.514              -0.091                        1.0                0.924
+enron_core  adopt_periphery_first_a0.50                           0.823                      0.502              -0.082                        1.0                0.939
+enron_core  adopt_periphery_first_a0.75                           0.807                      0.480              -0.066                        1.0                0.933
+enron_core           adopt_random_a0.25                           0.842                      0.499              -0.084                        1.0                0.886
+enron_core           adopt_random_a0.50                           0.824                      0.478              -0.074                        1.0                0.870
+enron_core           adopt_random_a0.75                           0.804                      0.456              -0.061                        1.0                0.871
+enron_core      decay_exponential_a0.00                           0.863                      0.520              -0.091                        1.0                0.910
+enron_core      decay_exponential_a0.50                           0.824                      0.477              -0.074                        1.0                0.874
+enron_core      decay_exponential_a0.90                           0.789                      0.444              -0.052                        1.0                0.875
+enron_core           decay_linear_a0.00                           0.857                      0.156              -0.079                        1.0                0.848
+enron_core           decay_linear_a0.50                           0.827                      0.110              -0.032                        1.0                0.714
+enron_core           decay_linear_a0.90                           0.799                      0.073               0.031                        1.0                0.683
+enron_core              qexp_0.50_a0.00                           0.862                      0.520              -0.091                        1.0                0.909
+enron_core              qexp_0.50_a0.75                           0.807                      0.450              -0.063                        1.0                0.867
+enron_core              qexp_0.70_a0.00                           0.865                      0.520              -0.091                        1.0                0.911
+enron_core              qexp_0.70_a0.75                           0.807                      0.456              -0.061                        1.0                0.869
+enron_core              qexp_0.85_a0.00                           0.862                      0.519              -0.091                        1.0                0.910
+enron_core              qexp_0.85_a0.75                           0.805                      0.461              -0.060                        1.0                0.873
+enron_core            rewire_0.00_a0.00                           0.866                      0.519              -0.091                        1.0                0.910
+enron_core            rewire_0.00_a0.75                           0.807                      0.457              -0.061                        1.0                0.870
+enron_core            rewire_0.02_a0.00                           0.865                      0.548              -0.096                        1.0                0.918
+enron_core            rewire_0.02_a0.75                           0.804                      0.484              -0.071                        1.0                0.885
+enron_core            rewire_0.05_a0.00                           0.864                      0.588              -0.101                        1.0                0.925
+enron_core            rewire_0.05_a0.75                           0.805                      0.527              -0.083                        1.0                0.903
+Full pipeline complete! Results saved under ../results/runs/.
