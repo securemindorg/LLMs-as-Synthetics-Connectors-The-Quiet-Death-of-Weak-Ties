@@ -1,0 +1,50 @@
+{
+  "generated_utc": "2026-11-29T02:26:19.927340+00:00",
+  "source": "Stanford Network Analysis Project (SNAP)",
+  "notes": [
+    "Node IDs in email-Eu-core-temporal.txt do NOT map 1-to-1 to node IDs in email-Eu-core.txt.",
+    "email-Enron.txt is an undirected graph containing both internal Enron and external addresses; filter/extract the core subgraph during ingestion (src/ingest.py)."
+  ],
+  "files": {
+    "eu_core": {
+      "url": "https://snap.stanford.edu/data/email-Eu-core.txt.gz",
+      "gz_file": "email-Eu-core.txt.gz",
+      "txt_file": "email-Eu-core.txt",
+      "gz_bytes": 79754,
+      "sha256_gz": "4b47acdb80197b085fe63c819c357ae488131ee904ed93d1b219a68b0f9e245f",
+      "record_lines": 25571,
+      "comment_lines": 0,
+      "citation": "Yin, Benson, Leskovec, & Gleich (KDD 2017); Leskovec, Kleinberg, & Faloutsos (TKDD 2007)"
+    },
+    "eu_core_labels": {
+      "url": "https://snap.stanford.edu/data/email-Eu-core-department-labels.txt.gz",
+      "gz_file": "email-Eu-core-department-labels.txt.gz",
+      "txt_file": "email-Eu-core-department-labels.txt",
+      "gz_bytes": 2663,
+      "sha256_gz": "e5abe5b4581a480032a63adcf2576c161785f45692642c6ebb0b1276f0f33669",
+      "record_lines": 1005,
+      "comment_lines": 0,
+      "citation": "Yin, Benson, Leskovec, & Gleich (KDD 2017)"
+    },
+    "eu_core_temporal": {
+      "url": "https://snap.stanford.edu/data/email-Eu-core-temporal.txt.gz",
+      "gz_file": "email-Eu-core-temporal.txt.gz",
+      "txt_file": "email-Eu-core-temporal.txt",
+      "gz_bytes": 1683428,
+      "sha256_gz": "f6cc93249978e59d1aba111b55ea10ec553917419a3be1210012b5db3580efa6",
+      "record_lines": 332334,
+      "comment_lines": 0,
+      "citation": "Paranjape, Benson, & Leskovec (WSDM 2017)"
+    },
+    "enron": {
+      "url": "https://snap.stanford.edu/data/email-Enron.txt.gz",
+      "gz_file": "email-Enron.txt.gz",
+      "txt_file": "email-Enron.txt",
+      "gz_bytes": 1055993,
+      "sha256_gz": "55cfead79b1f0161786179a48796c2a119bd7026a246238b257b6be9d8b69b68",
+      "record_lines": 367662,
+      "comment_lines": 4,
+      "citation": "Leskovec, Lang, Dasgupta, & Mahoney (Internet Mathematics 2009); Klimt & Yang (CEAS 2004)"
+    }
+  }
+}

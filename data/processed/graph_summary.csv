@@ -1,0 +1,6 @@
+graph,nodes,directed_edges,departments,mean_out_degree,cross_silo_edge_share,mean_weight,dept_modularity_Q
+eu_core,986,24929,42,25.28,0.6532,0.2095,0.4173
+enron_core,1469,99592,5,67.8,0.3663,0.2095,0.5476
+sbm_siloed,500,5175,10,10.35,0.1598,0.2095,0.8272
+sbm_corporate,500,6467,10,12.93,0.3074,0.2095,0.7541
+sbm_flat,500,10504,10,21.01,0.5766,0.2095,0.5132
